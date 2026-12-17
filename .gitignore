@@ -1,3 +1,19 @@
+# Environnement Python
 .venv/
+__pycache__/
+*.pyc
+
+# Fichiers générés par Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Générés par le projet (recréés par les scripts)
+stream/
 models/
 data/
+
+# Éditeur et système
+.vscode/
+.DS_Store
