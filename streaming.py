@@ -17,19 +17,34 @@ WORK = ROOT / "stream"
 FMT = "%Y-%m-%d %H:%M:%S"
 
 
+def fit_fallback(raw, holidays):
+    """Même modèle que traffic.py (forêt aléatoire, données avant TEST_START), sans passer par le disque."""
+    from pyspark.ml import Pipeline
+    from pyspark.ml.regression import RandomForestRegressor
+    from traffic import SEED, stages
+    train = features(clean(raw), holidays).where(
+        F.col("traffic_volume").isNotNull() & (F.col("ts") < TEST_START))
+    q50, q80 = train.approxQuantile("traffic_volume", [0.5, 0.8], 0.001)
+    rf = RandomForestRegressor(labelCol="traffic_volume", numTrees=60, maxDepth=12, seed=SEED)
+    return Pipeline(stages=stages() + [rf]).fit(train), {"q50": q50, "q80": q80}
+
+
 def main():
     spark = spark_session()
     raw = load_raw(spark).cache()
     columns = raw.columns
     schema = StructType([StructField(c, StringType()) for c in columns])
     holidays = holiday_dates(raw).cache()
-    model = PipelineModel.load(str(MODELS / "regression"))
-    seuils = json.loads((MODELS / "meta.json").read_text())
+    try:
+        model = PipelineModel.load(str(MODELS / "regression"))
+        seuils = json.loads((MODELS / "meta.json").read_text())
+    except Exception:
+        print("Modèle sauvegardé introuvable : réentraînement (forêt aléatoire) avant la simulation...")
+        model, seuils = fit_fallback(raw, holidays)
 
     def level(v):
         return LEVELS[2 if v >= seuils["q80"] else 1 if v >= seuils["q50"] else 0]
 
-    # Les dates sont des chaînes ISO : la comparaison de texte respecte l'ordre
     start = datetime.strptime(TEST_START + " 00:00:00", FMT)
     warm = (start - timedelta(days=8)).strftime(FMT)
     history = [r.asDict() for r in raw.where((F.col("date_time") >= warm) & (F.col("date_time") < start.strftime(FMT))).collect()]
@@ -55,7 +70,6 @@ def main():
             volume = float(current[0]["traffic_volume"])
             previous = waiting.pop(now, None)
             following = (t + timedelta(hours=1)).strftime(FMT)
-            # Ligne vide pour t+1 : ses variables viennent uniquement du passé
             empty = {c: None for c in columns}
             empty["date_time"] = following
             frame = spark.createDataFrame([[r[c] for c in columns] for r in history + [empty]], schema)
@@ -71,6 +85,9 @@ def main():
                     "niveau_h+1": None if forecast is None else level(forecast),
                     "alerte": forecast is not None and level(forecast) == LEVELS[2]}
             results.append(line)
+            OUT.mkdir(exist_ok=True)
+            (OUT / "streaming.json").write_text(
+                json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
             print(line, flush=True)
 
     query = (spark.readStream.schema(schema).option("maxFilesPerTrigger", 1)
@@ -80,7 +97,7 @@ def main():
         for i, hour in enumerate(hours):
             tmp = staging / f"{i:04d}.json"
             tmp.write_text("\n".join(json.dumps(r) for r in future if r["date_time"] == hour))
-            tmp.rename(source / tmp.name)  # dépôt atomique
+            tmp.rename(source / tmp.name)  
             query.processAllAvailable()
     finally:
         query.stop()

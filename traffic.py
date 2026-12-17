@@ -6,6 +6,9 @@ os.environ["TZ"] = "UTC"
 if hasattr(time, "tzset"):
     time.tzset()
 os.environ.setdefault("PYSPARK_PYTHON", sys.executable)
+if os.name == "nt" and Path("C:/hadoop/bin/winutils.exe").exists():
+    os.environ.setdefault("HADOOP_HOME", "C:\\hadoop")
+    os.environ["PATH"] = "C:\\hadoop\\bin;" + os.environ["PATH"]
 
 import matplotlib
 matplotlib.use("Agg")
@@ -234,8 +237,13 @@ def main():
 
     (OUT / "metrics.json").write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(report, indent=2, ensure_ascii=False))
-    model.write().overwrite().save(str(MODELS / "regression"))
+    MODELS.mkdir(exist_ok=True)
     (MODELS / "meta.json").write_text(json.dumps(report["seuils"]))
+    try:
+        model.write().overwrite().save(str(MODELS / "regression"))
+    except Exception as e:
+        print("Sauvegarde du modèle impossible (sous Windows : winutils/Hadoop manquant ?).")
+        print("Résultats déjà écrits ; streaming.py réentraînera le modèle.", str(e)[:300])
     spark.stop()
 
 

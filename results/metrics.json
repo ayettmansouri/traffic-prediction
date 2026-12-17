@@ -30,19 +30,19 @@
       "RMSE": 337.999,
       "MAE": 236.034,
       "R2": 0.971,
-      "duree_s": 8.4
+      "duree_s": 6.2
     },
     "foret_aleatoire": {
       "RMSE": 241.846,
       "MAE": 159.267,
       "R2": 0.985,
-      "duree_s": 43.3
+      "duree_s": 37.9
     },
     "gbt": {
       "RMSE": 255.167,
       "MAE": 169.737,
       "R2": 0.983,
-      "duree_s": 130.2
+      "duree_s": 100.6
     }
   },
   "meilleur_modele": "foret_aleatoire",

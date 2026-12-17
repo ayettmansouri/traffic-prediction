@@ -1,0 +1,434 @@
+[
+  {
+    "heure": "2017-10-01 00:00:00",
+    "volume": 1447.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": null,
+    "prevision_h+1": 869,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 01:00:00",
+    "volume": 894.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 868.9599002070473,
+    "prevision_h+1": 648,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 02:00:00",
+    "volume": 617.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 648.276426619776,
+    "prevision_h+1": 390,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 03:00:00",
+    "volume": 426.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 390.20575474897555,
+    "prevision_h+1": 374,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 04:00:00",
+    "volume": 356.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 373.69531638089853,
+    "prevision_h+1": 512,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 05:00:00",
+    "volume": 765.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 512.3206717519108,
+    "prevision_h+1": 1093,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 06:00:00",
+    "volume": 1654.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 1092.7777442596077,
+    "prevision_h+1": 1577,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 07:00:00",
+    "volume": 1838.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 1577.4640343159524,
+    "prevision_h+1": 2482,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 08:00:00",
+    "volume": 2403.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 2482.4053463512246,
+    "prevision_h+1": 2944,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 09:00:00",
+    "volume": 4429.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 2943.968402703323,
+    "prevision_h+1": 4434,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 10:00:00",
+    "volume": 5265.0,
+    "niveau": "Congestion",
+    "prevision_faite_pour_cette_heure": 4433.656063054357,
+    "prevision_h+1": 4983,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 11:00:00",
+    "volume": 4748.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4983.241542761504,
+    "prevision_h+1": 4807,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 12:00:00",
+    "volume": 4906.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4806.629405323675,
+    "prevision_h+1": 4813,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 13:00:00",
+    "volume": 5108.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4812.517710201695,
+    "prevision_h+1": 4942,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 14:00:00",
+    "volume": 4921.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4941.635325185596,
+    "prevision_h+1": 4878,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 15:00:00",
+    "volume": 4377.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4878.417287454228,
+    "prevision_h+1": 4429,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 16:00:00",
+    "volume": 4385.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4429.320030894633,
+    "prevision_h+1": 4349,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 17:00:00",
+    "volume": 4110.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4348.619063746037,
+    "prevision_h+1": 3859,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 18:00:00",
+    "volume": 3680.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 3858.769042047733,
+    "prevision_h+1": 3406,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 19:00:00",
+    "volume": 3060.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 3405.772989965464,
+    "prevision_h+1": 2798,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 20:00:00",
+    "volume": 2693.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 2798.4684458340303,
+    "prevision_h+1": 2251,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 21:00:00",
+    "volume": 2003.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 2250.8138870520665,
+    "prevision_h+1": 1753,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 22:00:00",
+    "volume": 1686.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 1752.5339182648024,
+    "prevision_h+1": 1414,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-01 23:00:00",
+    "volume": 1349.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 1413.9843391198165,
+    "prevision_h+1": 913,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 00:00:00",
+    "volume": 581.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 913.1298791338598,
+    "prevision_h+1": 393,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 01:00:00",
+    "volume": 326.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 393.34019999629885,
+    "prevision_h+1": 297,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 02:00:00",
+    "volume": 241.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 296.76613809815757,
+    "prevision_h+1": 351,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 03:00:00",
+    "volume": 334.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 350.9934631225314,
+    "prevision_h+1": 828,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 04:00:00",
+    "volume": 803.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 827.6192922942857,
+    "prevision_h+1": 2733,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 05:00:00",
+    "volume": 2894.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 2733.093371559786,
+    "prevision_h+1": 5574,
+    "niveau_h+1": "Congestion",
+    "alerte": true
+  },
+  {
+    "heure": "2017-10-02 06:00:00",
+    "volume": 5683.0,
+    "niveau": "Congestion",
+    "prevision_faite_pour_cette_heure": 5573.519276946127,
+    "prevision_h+1": 6547,
+    "niveau_h+1": "Congestion",
+    "alerte": true
+  },
+  {
+    "heure": "2017-10-02 07:00:00",
+    "volume": 6577.0,
+    "niveau": "Congestion",
+    "prevision_faite_pour_cette_heure": 6546.714982009085,
+    "prevision_h+1": 5897,
+    "niveau_h+1": "Congestion",
+    "alerte": true
+  },
+  {
+    "heure": "2017-10-02 08:00:00",
+    "volume": 6054.0,
+    "niveau": "Congestion",
+    "prevision_faite_pour_cette_heure": 5897.083159727704,
+    "prevision_h+1": 5049,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 09:00:00",
+    "volume": 5018.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 5048.924505186504,
+    "prevision_h+1": 4838,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 10:00:00",
+    "volume": 4342.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4837.573253953858,
+    "prevision_h+1": 4672,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 11:00:00",
+    "volume": 4519.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4672.471462631372,
+    "prevision_h+1": 4772,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 12:00:00",
+    "volume": 4683.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4772.4203799620445,
+    "prevision_h+1": 4905,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 13:00:00",
+    "volume": 4670.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4904.774594778105,
+    "prevision_h+1": 5028,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 14:00:00",
+    "volume": 4994.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 5027.956970160329,
+    "prevision_h+1": 5424,
+    "niveau_h+1": "Congestion",
+    "alerte": true
+  },
+  {
+    "heure": "2017-10-02 15:00:00",
+    "volume": 5737.0,
+    "niveau": "Congestion",
+    "prevision_faite_pour_cette_heure": 5424.300654898239,
+    "prevision_h+1": 6360,
+    "niveau_h+1": "Congestion",
+    "alerte": true
+  },
+  {
+    "heure": "2017-10-02 16:00:00",
+    "volume": 6667.0,
+    "niveau": "Congestion",
+    "prevision_faite_pour_cette_heure": 6360.125073944908,
+    "prevision_h+1": 6019,
+    "niveau_h+1": "Congestion",
+    "alerte": true
+  },
+  {
+    "heure": "2017-10-02 17:00:00",
+    "volume": 5599.0,
+    "niveau": "Congestion",
+    "prevision_faite_pour_cette_heure": 6019.262616217004,
+    "prevision_h+1": 4394,
+    "niveau_h+1": "Dense",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 18:00:00",
+    "volume": 3897.0,
+    "niveau": "Dense",
+    "prevision_faite_pour_cette_heure": 4393.798940058788,
+    "prevision_h+1": 3056,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 19:00:00",
+    "volume": 2631.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 3055.7716924876895,
+    "prevision_h+1": 2434,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 20:00:00",
+    "volume": 2208.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 2434.2909802000113,
+    "prevision_h+1": 1967,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 21:00:00",
+    "volume": 1958.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 1966.7179817814422,
+    "prevision_h+1": 1450,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 22:00:00",
+    "volume": 1356.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 1450.258424638333,
+    "prevision_h+1": 1042,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  },
+  {
+    "heure": "2017-10-02 23:00:00",
+    "volume": 867.0,
+    "niveau": "Fluide",
+    "prevision_faite_pour_cette_heure": 1042.2805884526645,
+    "prevision_h+1": 575,
+    "niveau_h+1": "Fluide",
+    "alerte": false
+  }
+]
