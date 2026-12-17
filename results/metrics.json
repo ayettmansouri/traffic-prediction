@@ -1,0 +1,114 @@
+{
+  "donnees": {
+    "lignes_brutes": 48204,
+    "heures_uniques": 40575,
+    "debut": "2012-10-02 09:00:00",
+    "fin": "2018-09-30 23:00:00",
+    "heures_manquantes": 11976,
+    "temperatures_aberrantes": 10,
+    "pluies_aberrantes": 1
+  },
+  "decoupage": {
+    "train": 20431,
+    "validation": 4307,
+    "test": 8629
+  },
+  "references_test": {
+    "persistance_H-1": {
+      "RMSE": 816.726,
+      "MAE": 589.647,
+      "R2": 0.828
+    },
+    "moyenne_jour_heure": {
+      "RMSE": 493.001,
+      "MAE": 282.504,
+      "R2": 0.937
+    }
+  },
+  "validation": {
+    "regression_lineaire": {
+      "RMSE": 337.999,
+      "MAE": 236.034,
+      "R2": 0.971,
+      "duree_s": 8.4
+    },
+    "foret_aleatoire": {
+      "RMSE": 241.846,
+      "MAE": 159.267,
+      "R2": 0.985,
+      "duree_s": 43.3
+    },
+    "gbt": {
+      "RMSE": 255.167,
+      "MAE": 169.737,
+      "R2": 0.983,
+      "duree_s": 130.2
+    }
+  },
+  "meilleur_modele": "foret_aleatoire",
+  "test": {
+    "RMSE": 252.539,
+    "MAE": 164.418,
+    "R2": 0.984
+  },
+  "seuils": {
+    "q50": 3321.0,
+    "q80": 5156.0
+  },
+  "congestion": {
+    "A_seuils_sur_regression": {
+      "accuracy": 0.939,
+      "precision_Fluide": 0.963,
+      "rappel_Fluide": 0.98,
+      "precision_Dense": 0.914,
+      "rappel_Dense": 0.895,
+      "precision_Congestion": 0.922,
+      "rappel_Congestion": 0.913,
+      "f1_macro": 0.931,
+      "matrice_confusion": [
+        [
+          4008,
+          79,
+          1
+        ],
+        [
+          156,
+          2484,
+          136
+        ],
+        [
+          0,
+          154,
+          1611
+        ]
+      ]
+    },
+    "B_classification_directe": {
+      "accuracy": 0.937,
+      "precision_Fluide": 0.964,
+      "rappel_Fluide": 0.976,
+      "precision_Dense": 0.905,
+      "rappel_Dense": 0.899,
+      "precision_Congestion": 0.923,
+      "rappel_Congestion": 0.906,
+      "f1_macro": 0.929,
+      "matrice_confusion": [
+        [
+          3990,
+          96,
+          2
+        ],
+        [
+          148,
+          2496,
+          132
+        ],
+        [
+          0,
+          166,
+          1599
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+pyspark>=3.5,<3.6
+numpy<2
+pandas<3
+matplotlib
+setuptools
